@@ -7,14 +7,14 @@ This project is an IoT-based smart attendance management system developed using 
 To develop an automated attendance system that reduces manual work and makes attendance management easier and more efficient.
 
 ## 3. Technologies Used
-- ESP32
+- ESP8266 NodeMCU(ESP-12E)
 - RFID Technology
 - MFRC522 RFID Reader
 - Arduino IDE
 - Embedded C/C++
 
 ## 4. Hardware Components
-- ESP32 Development Board
+- ESP8266 Development Board
 - MFRC522 RFID Module
 - RFID Cards
 - LCD Display 
