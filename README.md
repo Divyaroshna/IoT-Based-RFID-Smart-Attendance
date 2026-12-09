@@ -4,7 +4,7 @@
 This project is an IoT-based smart attendance management system developed using RFID technology and embedded systems. It identifies users through RFID cards to simplify the attendance process.
 
 ## 2. Objective
-To develop an automated attendance system that reduces manual work and makes attendance management easier and more efficient.
+To develop an automated attendance system that reduces manual work and makes attendance management easier and more efficient. 
 
 ## 3. Technologies Used
 - ESP8266 NodeMCU(ESP-12E)
