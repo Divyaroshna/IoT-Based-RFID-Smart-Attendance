@@ -40,3 +40,9 @@ completed
 
 ## 9. Author
 Divya Roshna RJ
+
+## 10. Block Diagram
+![Block Diagram](RFID_Attendance_Block_Diagram.png)
+
+## 11. Circuit Diagram
+![Circuit Diagram](RFID_Attendance_Circuit_Diagram.png)
